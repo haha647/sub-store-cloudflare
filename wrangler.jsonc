@@ -25,7 +25,7 @@
     {
       "binding": "DB",
       "database_name": "sub-store-cloudflare",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "73751709-15d3-41c5-8a08-84c5a9e4dc48",
       "migrations_dir": "cloudflare/migrations"
     }
   ],
